@@ -130,15 +130,32 @@ start implementing solutions.
 
 ## Participants Setup
 
-Before you start working in Project Eul/er problems, you can download some
-examples:
+Before you start working in Project Euler problems, you can download some
+examples shared by other Participants. There will be a formal registration and
+sharing process, but for now the easy way is:
 
 ```sh
-   cd usr     # current dir should be alice/project_euler/usr
-   git clone git@github.com:rocher/Alice_Project_Euler_Rocher
-   cd rocher
-   alr build
+   ./action/usr-setup.sh
 ```
+
+This script clones a Participant' repository in a common place, the directory
+`usr`, and accommodates some shared resources.
+
+## Running Some Examples
+
+But before taking a look what's inside this repository, let's build it:
+
+```sh
+    cd usr/rocher
+    alr build
+```
+In the `bin` directory you have all the binaries generated, a set of solutions
+implemented for a number of problems from Project Euler.
+
+Note that there are binaries named `c00*` and few ones named `g00*`. The formers
+implement a command line interface. The latter implement a graphical user
+interface: run them and point your browser to
+[localhost:8080](http://localhost:8080).
 
 ---
 ¹Support for other sources will be provided soon.
