@@ -6,6 +6,8 @@
  │
  ├─ <a href="Coding-Excellence"><b>Coding Excellence</b></a>
  │
+ ├─ <a href="Getting-Started"><b>Getting Started</b></a>
+ │
  ├─ <u>Collaboration</u>
  │   ├─ <a href="Use-Cases">Use Cases</a>
  │   ├─ <a href="Collaboration-Model">Model</a>

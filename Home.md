@@ -41,7 +41,7 @@ So whether you're a seasoned Ada programmer or new to the language, Alice is the
 perfect platform to hone your skills and push your limits.
 
 > See also [Problem Sources](Problem-Sources), [Coding
-> Excellence](Coding-Excellence).
+> Excellence](Coding-Excellence), [Getting Started](Getting-Started).
 
 ## Collaboration
 
@@ -61,42 +61,6 @@ welcome contributions from anyone who is interested in helping to build a
 vibrant and supportive community.
 
 > See also [Collaboration Roles](Collaboration-Roles).
-
-## [draft]  Getting Started
-
-### For Participants
-
-If you're new to Alice and want to start solving problems, follow these steps:
-
-  * Install [Alire ↗](https://alire.ada.dev) on your machine.
-
-  * Get Alice from Alire. 
-
-  * Browse the available Problem Sources in Alice and explore how to work in it.
-    
-  * Choose a problem to work on.
-
-  * Implement your solution and submit it to the community for feedback and
-    comments.
-
-> Check out our [Participant's Guide](Under_Development) for more detailed
-> information.
-
-### For Developers
-
-If you want to contribute to Alice's development, here are some resources to get
-you started:
-
-  * Clone the Alice repository from GitHub.
-
-  * Check the issues tab to see what needs to be worked on.
-
-  * Fork the repository and create a branch for your changes.
-
-  * Implement your changes and submit a pull request for review.
-
-> Check out our [Developer's Guide](Under_Development) for more detailed
-> information.
 
 ## Status
 

@@ -1,6 +1,6 @@
 <img src="Alice_Adventures.png" width="250" />
 
-# Getting Started Tutorial
+# Getting Started
 
 This page explains the process to setup Alice environment and run some examples,
 as well as the main concepts behind the model used currently to share contents.
@@ -134,12 +134,13 @@ Before you start working in Project Eul/er problems, you can download some
 examples:
 
 ```sh
-   cd usr  # you should be in alice/project_euler/usr
+   cd usr     # current dir should be alice/project_euler/usr
    git clone git@github.com:rocher/Alice_Project_Euler_Rocher
    cd rocher
    alr build
 ```
 
 ---
-¹Support for other platforms will be provided soon.
+¹Support for other sources will be provided soon.
+
 ²*Crate* is the generic name of the software packages managed by Alire.
