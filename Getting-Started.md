@@ -111,7 +111,7 @@ In the picture you can see:
    * *User_N «Problem_Source»*: This is the place where Participants implement
      their solutions to Problems of a specific Problem Source.
 
-This can seem too abstract right now, so le't continue.
+This can seem too abstract right now, so let's continue.
 
 ## Project Euler Setup
 
