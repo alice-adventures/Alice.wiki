@@ -3,10 +3,69 @@
 # Getting Started
 
 This page explains the process to setup Alice environment and run some examples,
-as well as the main concepts behind the model used currently to share contents.
+as well as the main concepts behind the model used to share contents.
 
-This tutorial is provided for Linux¹. The only requirement before you continue is
-to have `git` and `curl` installed. You need also a basic linker. In Ubuntu,
+You have two options:
+
+  1. Use a docker container to quickly test what's inside Alice, or
+  2. Follow the detailed steps in the [Tutorial](#tutorial) below.
+
+# Using Docker
+
+Using docker lets you quickly reproduce all the steps shown in the tutorial
+inside a docker container. Later on, if you want to participate in Alice, you
+can continue using the docker or, if using Linux, remove the docker container
+and image and install Alice in your system.
+
+## Create the docker image
+
+First thing you need is a docker image, named `alice-adventures` with the tag
+`alpha`:
+
+```sh
+   docker build --tag alice-adventures:alpha https://raw.githubusercontent.com/alice-adventures/Alice/main/Dockerfile
+```
+
+This will perform all tasks in the tutorial, including compiling the
+examples. You can safely ignore all the warning messages you'll see.
+
+## Running a container
+
+In case you want to run some GUI examples, you need to forward network port 8080
+of the docker container to your local host port 8080, or any other port not
+used. In the example, docker port 8080 is mapped to the local host port 8088.
+When you are requested to connect to port 8080 (from inside the docker) you have
+to point your browser to `localhost:8088`:
+
+```sh
+   docker run --name alice -it -p8088:8080 alice-adventures:alpha
+```
+
+This command runs a container named `alice` from the docker image you've just
+created and opens a `bash` session into it.
+
+## Running an example
+
+The build process installs and compiles a repository of examples from Project
+Euler. You can run problems 1 to 30 from the command line, like:
+
+```sh
+   cd ~/alice/project_euler/usr/rocher
+   ./bin/c0001_multiples_of_3_or_5
+   ./bin/c0020_factorial_digit_sum
+   ./bin/c0030_digit_fifth_power
+```
+
+Also, some problems provide a GUI implementation:
+
+```sh
+   ./bin/g0014_longest_collatz_sequence
+```
+
+# Tutorial
+
+This tutorial is provided for Linux¹. The only requirement before you continue
+is to have `git` and `curl` installed. You need also a basic linker. In Ubuntu,
 installing `build-essential` is enough.
 
 The steps presented here are:
