@@ -158,6 +158,6 @@ interface: run them and point your browser to
 [localhost:8080](http://localhost:8080).
 
 ---
-¹Support for other sources will be provided soon.
+¹Support for other operating systems will be provided soon.
 
 ²*Crate* is the generic name of the software packages managed by Alire.
