@@ -40,8 +40,11 @@ with your fellow Participants!
 So whether you're a seasoned Ada programmer or new to the language, Alice is the
 perfect platform to hone your skills and push your limits.
 
-> See also [Problem Sources](Problem-Sources), [Coding
-> Excellence](Coding-Excellence), [Getting Started](Getting-Started).
+> See also
+>   * [Problem Sources](Problem-Sources)
+>   * [Coding Excellence](Coding-Excellence)
+>   * [Getting Started](Getting-Started)
+>   * [Resources](Resources)
 
 ## Collaboration
 

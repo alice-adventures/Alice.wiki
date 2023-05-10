@@ -23,5 +23,7 @@
  │
  ├─ <a href="Glossary"><b>Glossary</b></a>
  │
+ ├─ <a href="Resources"><b>Resources</b></a>
+ │
  └─ <a href="License"><b>License</b></a>
 </code></pre>
