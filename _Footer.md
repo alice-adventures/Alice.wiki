@@ -1,5 +1,5 @@
 
-### [Contents](Contents)
+### • &nbsp; [Contents](Contents) &nbsp; • &nbsp; [Wiki Map](Wiki-Map) &nbsp; •
 ---
 License
 
