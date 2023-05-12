@@ -21,6 +21,8 @@
  │   ├─ CodinGame
  │   └─ Advent of Code
  │
+ ├─ <a href="Wiki-Map"><b>Wiki Map</b></a>
+ │
  ├─ <a href="Glossary"><b>Glossary</b></a>
  │
  ├─ <a href="Resources"><b>Resources</b></a>
