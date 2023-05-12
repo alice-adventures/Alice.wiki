@@ -11,7 +11,7 @@ The proposed collaboration model for Alice involves three key artifacts
    * The Participant's own repository
 
 <p align="center">
-    <img src="repositories.png" width="90%" />
+    <img src="repositories.png" width="85%" />
 </p>
 
 ## Alice Platform

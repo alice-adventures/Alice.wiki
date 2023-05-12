@@ -6,7 +6,7 @@
 The most common uses cases in Alice are depicted in the next diagram:
 
 <p align="center">
-  <img src="use-cases.png" with="90%">
+  <img src="use-cases.png" with="85%">
 </p>
 
 Developers provide libraries and tools for a Problem Source. For example, in
