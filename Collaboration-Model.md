@@ -6,7 +6,7 @@
 
 The proposed collaboration model for Alice involves three key artifacts
 
-   * The Alice platform
+   * The Alice framework
    * A data repository for each Problem Source
    * The Participant's own repository
 
@@ -14,14 +14,14 @@ The proposed collaboration model for Alice involves three key artifacts
     <img src="repositories.png" width="85%" />
 </p>
 
-## Alice Platform
+## Alice Framework
 
-The Alice platform, with all the required interfaces and implementations, will
+The Alice framework, with all the required interfaces and implementations, will
 be available via Alire. This means that Participants can easily download and
-update the platform, while Developers can distribute it in a uniform way.
+update the framework, while Developers can distribute it in a uniform way.
 
-Alice platform supports different Problem Sources by providing a set of
-interfaces that Participants must implement to interact with the platform. Each
+Alice framework supports different Problem Sources by providing a set of
+interfaces that Participants must implement to interact with the framework. Each
 Problem Source has its own requirements and there will be big differences among
 them. For example, for Project Euler there are two interfaces that Participants
 can choose: a CLI or a GUI. On the other hand, CodinGame will require more

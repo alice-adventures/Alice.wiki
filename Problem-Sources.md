@@ -76,13 +76,13 @@ Developers Academy ↗](https://adadevelopersacademy.org/).
 > Ada support in online Problem Sources: a missing opportunity
 
 Unfortunately, vast majority of the currently available coding platforms do not
-offer Ada as a supported language. The only one we'have found is [SPOJ
+offer Ada as a supported language. The only one we have found is [SPOJ
 ↗](https://spoj.com), the *Sphere Online Judge*, which supports Ada95 (gnat
 8.3). If you know another one, please let us know.
 
 We understand that this can be frustrating for Ada enthusiasts and developers,
 but we hope that in the future, more platforms will offer support for Ada. In
-the meantime, Alice provides a platform for Ada developers to showcase their
+the meantime, Alice provides a framework for Ada developers to showcase their
 skills and engage with other developers in the community.
 
 ## Additional Problem Sources

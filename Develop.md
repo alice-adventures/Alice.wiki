@@ -73,8 +73,8 @@ See for example [Euler Tools ↗](https://github.com/rocher/euler_tools).
 ## Support new architectures
 
 You can work on migrating support for Alice to other architectures, such as ARM,
-RISC-V or other MCUs, to make the platform more accessible to a wider range of
-devices. This would require optimizing the platform to work efficiently on
+RISC-V or other MCUs, to make the framework more accessible to a wider range of
+devices. This would require optimizing the framework to work efficiently on
 devices with limited resources and implementing support for programming
 languages commonly used in embedded systems, such as C and Assembly.
 
@@ -82,4 +82,4 @@ languages commonly used in embedded systems, such as C and Assembly.
 
 Although Alice is currently focused on Ada programming language, developers can
 add support for other programming languages and expand the range of challenges
-and competitions available on the platform.
+and competitions available on the framework.
