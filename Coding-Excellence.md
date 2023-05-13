@@ -3,9 +3,9 @@
 # Coding Excellence
 
 At Alice, we believe that coding excellence can be achieved by embracing Ada,
-SPARK, and SOLID principles¹. We strive to create a community of both
-Participants and Developers who are passionate about software development and
-committed to continuous learning and improvement.
+SPARK and SOLID principles, among others¹. We strive to create a community of
+both Participants and Developers who are passionate about software development
+and committed to continuous learning and improvement.
 
 To achieve coding excellence in Alice, Developers and Participants can follow
 good coding practices, engage in peer review, use testing frameworks, utilize
@@ -86,4 +86,5 @@ their code, such as complexity, readability, and maintainability. This can help
 identify areas for improvement and ensure that the code is of high quality.
 
 ---
-¹ Other principles are also considered: DRY, KISS, YAGNI or Law of Demeter.
+¹ Other principles considered: Correctness by Construction, DRY, KISS, YAGNI and
+Law of Demeter.
