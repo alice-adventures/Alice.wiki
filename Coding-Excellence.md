@@ -14,7 +14,7 @@ tools to measure the quality of their code.
 
 For Participants, we encourage the use of Ada and SPARK as programming languages
 to develop reliable, secure, and high-performance code. We provide support to a
-rich set of Problem Sources through interfaces that participants can implement
+rich set of Problem Sources through interfaces that Participants can implement
 to solve Problems and explore different algorithms and data structures. We also
 emphasize the importance of writing clear and maintainable code by following
 SOLID principles.
@@ -22,7 +22,7 @@ SOLID principles.
 For Developers, we are committed to creating a robust and extensible framework.
 We encourage the use of SOLID principles in designing and implementing new
 features and functionality, and we provide a collaborative development
-environment where developers can share knowledge and experience.
+environment where Developers can share knowledge and experience.
 
 While we strive to achieve coding excellence through the implementation of the
 best practices, we recognize that we are not perfect. We know that there is
@@ -54,7 +54,7 @@ learning from each other's approaches and gaining insights into new techniques.
 
 ## Peer review
 
-Developers can engage in peer review, where other developers review their code
+Developers can engage in peer review, where other Developers review their code
 and provide feedback. This can help identify potential issues or bugs, and
 improve the overall quality of the code.
 

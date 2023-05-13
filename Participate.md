@@ -22,7 +22,7 @@ interface.
 ## Learn Ada by example
 
 Explore and understand examples of code that are available in Alice. Improve the
-design and implementation shared by other participants, or take inspiration from
+design and implementation shared by other Participants, or take inspiration from
 them to apply new language features and
 [SOLID](https://en.wikipedia.org/wiki/SOLID) design concepts.
 

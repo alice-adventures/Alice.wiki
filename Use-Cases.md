@@ -23,7 +23,7 @@ This usually consist in accessing the specification of problem or puzzle and
 implementing the appropriate interface. There is no limit to this: Participants
 can use any external library, multitasking, resources in Alire, etc. They
 provide they solutions from their own repository, and can access also
-repositories from other registered participants.
+repositories from other registered Participants.
 
 If certain problem is not available in the Problem Source (e.g. nobody solved
 yet Project Euler problem 42), they can share the problem specification obtained

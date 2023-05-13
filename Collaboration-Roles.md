@@ -32,7 +32,7 @@
     insights on the user experience and usability of the framework.
   
   * Participants also help test and validate the solutions provided by the
-    developers, ensuring that the framework is effective and reliable for all
+    Developers, ensuring that the framework is effective and reliable for all
     users.
 
 > See also [Participate](Participate).

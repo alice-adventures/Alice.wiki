@@ -12,7 +12,7 @@ In Alice, we provide support for some of the most well-known and respected
 Problem Sources, such as Project Euler, Codingame, and Advent of Code. Each of
 these platforms has its own set of features, rules, and difficulty levels, and
 choosing the right one can make a big difference in your experience as a
-participant.
+Participant.
 
 ## Project Euler
 

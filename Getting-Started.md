@@ -80,7 +80,7 @@ The steps presented here are:
 
 These steps are performed in the command line with `git` and `alr`, the Alire
 command (see below). It is planned to provide the `alice` tool that will be in
-charge of all these steps, resource handling and participant management
+charge of all these steps, resource handling and Participant management
 (registration, sharing ..).
 
 ## Install Alire
@@ -178,9 +178,9 @@ This can seem too abstract right now, so let's continue.
 
 ## Project Euler Setup
 
-For participants eager to solve problems from Project Euler, this step opens the
-Problem Source `Project_Euler`. It contains all what participants need to
-implement a problem from Project Euler in Alice:
+For Participants eager to solve problems from Project Euler, this step opens the
+Problem Source `Project_Euler`. It contains all what Participants need to
+implement a Problem from Project Euler in Alice:
 
 ```sh
    git clone https://github.com/alice-adventures/project_euler.git
@@ -188,7 +188,7 @@ implement a problem from Project Euler in Alice:
    alr build
 ```
 This is the root directory for adventures in this Project Euler. Here you can
-download crates or repositories from other participants, and set your own to
+download crates or repositories from other Participants, and set your own to
 start implementing solutions.
 
 ## Participants Setup
