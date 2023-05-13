@@ -85,8 +85,8 @@ charge of all these steps, resource handling and participant management
 
 ## Install Alire
 
-First of all you must download Alire, the Ada Library Repository, from
-[alire.ada.dev](https://alire.ada.dev/). Install it somewhere in your `PATH` (we
+First of all you must download Alire, the Ada Library Repository, from the
+[Alire website](https://alire.ada.dev/). Install it somewhere in your `PATH` (we
 suggest using `/usr/local/bin`).
 
 Alire if a powerful tool that allows you to setup your preferred toolchain
@@ -118,22 +118,26 @@ Next step is to setup yor preferred toolchain:
 ```
 
 This command will offer a list of possible compilers and builders that can be
-downloaded from the community index, including the local Ada compiler you have
-also installs (if any). We strongly recommend using the latest `gnat_native` and
-`gprbuild` tools, usually the two default options.
+downloaded from the community index. We strongly recommend using the most recent
+`gnat_native` and `gprbuild` tools, usually the two default options.
 
 ## Alice Setup
 
-Now it's time to clone, build and setup Alice:
+Now it's time to get and build Alice:
 
 ```sh
-   git clone git@github.com:alice-adventures/alice.git alice
+   alr get alice
 ```
 
 This command will download Alice and all its dependencies in a directory called
 something like `alice_<version>_<commit_id>`. As this folder is your main entry
-point to ~~the rabbit hole~~ Alice, we recommend renaming it. Now, you can enter
-and build Alice environment ..
+point to ~~the rabbit hole~~ Alice, we recommend renaming it.
+
+```sh
+   mv alice_* alice
+```
+
+Now, you can enter and build Alice environment ..
 
 ```sh
    cd alice
@@ -179,12 +183,12 @@ Problem Source `Project_Euler`. It contains all what participants need to
 implement a problem from Project Euler in Alice:
 
 ```sh
-   git clone git@github.com:alice-adventures/project_euler.git
+   git clone https://github.com/alice-adventures/project_euler.git
    cd project_euler
    alr build
 ```
-This is also the root directory for adventures in this Problem Source. Here you
-can download crates or repositories from other participants, and set your own to
+This is the root directory for adventures in this Project Euler. Here you can
+download crates or repositories from other participants, and set your own to
 start implementing solutions.
 
 ## Participants Setup
