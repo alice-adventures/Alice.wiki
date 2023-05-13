@@ -21,12 +21,11 @@ be available via Alire. This means that Participants can easily download and
 update the framework, while Developers can distribute it in a uniform way.
 
 Alice framework supports different Problem Sources by providing a set of
-interfaces that Participants must implement to interact with the framework. Each
-Problem Source has its own requirements and there will be big differences among
-them. For example, for Project Euler there are two interfaces that Participants
-can choose: a CLI or a GUI. On the other hand, CodinGame will require more
-complex interfaces and *Problem Runners* to allow interaction in graphical
-puzzles.
+interfaces that Participants must implement. Each Problem Source has its own
+requirements and there will be big differences among them. For example, for
+Project Euler there are two interfaces that Participants can choose: a CLI or a
+GUI. On the other hand, CodinGame will require more complex interfaces and
+*Problem Runners* to allow interaction in graphical puzzles.
 
 ## Problem Source Repository
 
@@ -36,26 +35,20 @@ be shared among all Participants. Depending on the complexity, this *place* will
 be simply a GitHub repository (most probably in the case of Project Euler) or
 another Alire crate (most probably in the case of CodinGame).
 
-Participants interested in an specific Problem Source can integrate its
+Participants interested in an specific Problem Source can integrate its personal
 repository² or Alire crate to start solve Problems. In some cases, Participants
 will be allowed to upload new content as well. This will enable a collaborative
 environment where Participants can share and learn from each other's solutions.
 
-### Examples
+---
 
-#### Project Euler
-
-The most frequent uses cases are:
-In other cases, Participants won't be able to start
-
-#### CodinGame
-
-
-## Participants Repository
+*Please note that Alice is still in early development stage and this model can
+change over time. Take a look of the first proof of concept of this model in
+[Getting Started](Getting-Started).*
 
 ---
 ¹This does not mean that solutions will be made publicly available, but there
 will be means to check if an answer is correct or a set of test cases to check
 Participant's implementations.
 
-²As a GitHub submodule.
+²Possibly as a GitHub submodule.
