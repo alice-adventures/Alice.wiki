@@ -76,7 +76,7 @@ Developers Academy ↗](https://adadevelopersacademy.org/).
 > Ada support in online Problem Sources: a missing opportunity
 
 Unfortunately, vast majority of the currently available coding platforms do not
-offer Ada as a supported language. The only one we have found is [SPOJ
+offer Ada as a supported language². The only one we have found is [SPOJ
 ↗](https://spoj.com), the *Sphere Online Judge*, which supports Ada95 (gnat
 8.3). If you know another one, please let us know.
 
@@ -88,11 +88,15 @@ skills and engage with other developers in the community.
 ## Additional Problem Sources
 
 There are many online coding platforms out there with plenty of puzzles and
-challenges! But if you thing that it would be interesting to create a new
-*internal+ Problem Source, with contents focused on the Ada and SPARK languages,
-possibly made up from collaboration between users, sure! Please contact us and
-let us know your ideas.
+challenges, and we are open to include support for them.
+
+But, if you thing that it is worth to create a new Problem Source with focus on
+the Ada and SPARK languages, with critical and high integrity aspects, possibly
+made up from collaboration between users, SURE! Please contact us and let us
+know your ideas: we also have similar ideas in mind!
 
 ---
 ¹People asked to add support for Ada several times, many years ago, but it is
 still not supported.
+
+²It has requested several times in CodinGame (we too!), but with no success.
