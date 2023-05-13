@@ -157,7 +157,7 @@ First of all, a nice picture is always welcomed:
 
 In the picture you can see:
 
-  * *Alice Platform*, or environment: this is exactly what you have in your
+  * *Alice Framework*, or environment: this is exactly what you have in your
     `alice` directory. It must be cloned from GitHub. When compiled, it builds
     the the `alice` command which is used to manage different Problem Sources
     supported in Alice (and more stuff to come later).

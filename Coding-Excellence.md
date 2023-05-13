@@ -19,7 +19,7 @@ to solve Problems and explore different algorithms and data structures. We also
 emphasize the importance of writing clear and maintainable code by following
 SOLID principles.
 
-For Developers, we are committed to creating a robust and extensible platform.
+For Developers, we are committed to creating a robust and extensible framework.
 We encourage the use of SOLID principles in designing and implementing new
 features and functionality, and we provide a collaborative development
 environment where developers can share knowledge and experience.
@@ -32,7 +32,7 @@ Alice to provide the best possible user experience.
 We welcome feedback and suggestions from our community of Participants and
 Developers, as they play an essential role in helping us achieve our goals. With
 their contributions and support, we can work together to create a vibrant and
-thriving platform for learning and inspiring coding excellence.
+thriving framework for learning and inspiring coding excellence.
 
 ## Good coding practices
 
