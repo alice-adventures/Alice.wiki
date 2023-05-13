@@ -15,8 +15,9 @@ Implement new solutions in Ada: there are +800 Problems in Project Euler, tons
 of Puzzles in Codingame and hundreds of challenges in Advent of Code. Currently,
 only Project Euler is supported, but there plans to support more.
 
-If you already have solutions for some problems, then you can easily adapt your
-solution in Alice with minimal effort by implementing a CLI interface.
+If you already have solutions for some Project Euler problems, then you can
+easily adapt your solution in Alice with minimal effort by implementing a CLI
+interface.
 
 ## Learn Ada by example
 
