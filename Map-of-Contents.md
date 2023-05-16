@@ -1,6 +1,6 @@
 <img src="Alice_Adventures.png" width="250" />
 
-# Wiki Map
+# Map of Contents
 
 In case you see too many pages, here you have a reading guide:
 
