@@ -1,5 +1,4 @@
-
-### • &nbsp; [Contents](Contents) &nbsp; • &nbsp; [Wiki Map](Wiki-Map) &nbsp; •
+  * ### [Tree of Contents](Tree-of-Contents) &nbsp; • &nbsp; [Map of Contents](Map-of-Contents)
 ---
 License
 
