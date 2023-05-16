@@ -2,8 +2,10 @@
 
 # Map of Contents
 
-In case you see too many pages, here you have a reading guide:
+InUnlock the secrets of Wonderland! Follow the Map of Contents and embark on an epic adventure!
 
 <p align="center">
-    <img src="wiki-map.png" width="85%"/>
+    <br>
+    <img src="wiki-map.png" width="90%"/>
+    <br>
 </p>
