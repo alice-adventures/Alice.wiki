@@ -2,7 +2,8 @@
 
 # Map of Contents
 
-InUnlock the secrets of Wonderland! Follow the Map of Contents and embark on an epic adventure!
+Unlock the secrets of Wonderland! Follow the Map of Contents and embark on an
+epic adventure!
 
 <p align="center">
     <br>
