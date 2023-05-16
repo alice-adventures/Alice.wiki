@@ -40,31 +40,6 @@ with your fellow Participants!
 So whether you're a seasoned Ada programmer or new to the language, Alice is the
 perfect framework to hone your skills and push your limits.
 
-> See also
->   * [Problem Sources](Problem-Sources)
->   * [Coding Excellence](Coding-Excellence)
->   * [Getting Started](Getting-Started)
->   * [Resources](Resources)
-
-## Collaboration
-
-There are two types of collaboration that can take place in Alice: Participant
-and Developer.
-
-Participant collaboration is all about solving problems provided by the Problem
-Sources and sharing your solutions with the community. Participants can also
-provide feedback and suggestions to help grow the support of any Problem Source.
-
-On the other hand, Developer collaboration is focused on improving and extending
-the Alice framework. This can include adding support for new Problem Sources,
-improving existing functionality, and implementing new features.
-
-Both types of collaboration are essential for the success of Alice and we
-welcome contributions from anyone who is interested in helping to build a
-vibrant and supportive community.
-
-> See also [Collaboration Roles](Collaboration-Roles).
-
 ## Status
 
 Alice is still in the early stages of definition and development, and things are
@@ -83,8 +58,10 @@ robust framework that will benefit the entire community.
 We welcome feedback and suggestions from users on how we can improve and
 prioritize our development efforts to better serve their needs.
 
+## What's Next?
+
+Lost in Wonderland? Check out the [Map of Contents](Map-of-Contents) for
+guidance!
+
 ---
-¹Currently, only support for Project Euler is present in Alice. See also
-[Project Euler ↗](https://projecteuler.net), [Codingame
-↗](https://codingame.com) or [Advent of Code ↗](https://adventofcode.com) in
-case you don't know them.
+¹Currently, only support for Project Euler is present in Alice.
